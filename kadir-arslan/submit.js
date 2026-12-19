@@ -17,7 +17,7 @@
   }
 
   function showBanner(form, text, isError) {
-    var id = "siteusta-form-banner";
+    var id = "orar-tr-form-banner";
     var old = document.getElementById(id);
     if (old) old.remove();
     var el = document.createElement("div");
