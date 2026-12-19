@@ -1,14 +1,79 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kadir Arslan</title>
-  <link rel="stylesheet" href="styles.css?v=2" />
-</head>
-<body>
+            <!DOCTYPE html>
+            <html lang="tr">
+            <head>
+              <meta charset="UTF-8" />
+              <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+              <title>Kadir Arslan · Orar TR</title>
+              <link rel="icon" type="image/png" href="../orar-tr-logo.png" />
+              <link rel="stylesheet" href="styles.css?v=3" />
+              <style>.orar-tr-brand-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 16px;
+  margin: 0 auto 14px;
+  max-width: 720px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.orar-tr-brand-bar img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #090A10;
+  padding: 2px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+}
+.orar-tr-brand-bar span {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: inherit;
+  opacity: 0.92;
+}
+.orar-tr-footer {
+  margin: 28px auto 18px;
+  padding: 14px 18px;
+  max-width: 720px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 14px;
+  background: #090A10;
+  color: #f1f5f9;
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  text-align: center;
+}
+.orar-tr-footer img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.orar-tr-footer strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+.orar-tr-footer a {
+  color: #f87171;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(248, 113, 113, 0.45);
+}
+.orar-tr-footer a:hover {
+  color: #fca5a5;
+}</style>
+            </head>
+            <body>
+            <div class="orar-tr-brand-bar" data-orar-tr-header="true"><img src="../orar-tr-logo.png" alt="Orar TR Logo" /><span>Orar TR Formlar</span></div>
 <div class="page-wrapper"><header class="form-header"><div class="brand-badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg><span>Kadir Arslan</span></div><h1>Online Randevu & Rezervasyon</h1><p>Size en uygun tarih ve saati seçerek hızlıca randevu talebinizi oluşturun.</p><div class="progress-container" aria-label="Form doldurma ilerlemesi"><div class="progress-bar" id="formProgress"></div></div></header><main><section class="form-card"><form id="randevuForm" action="#" method="POST"><div class="form-section"><h2><span class="step-num">01</span> Kişisel Bilgiler</h2><div class="form-grid"><div class="form-group"><label for="ad_soyad">Ad Soyad <span class="req">*</span></label><input type="text" id="ad_soyad" name="ad_soyad" placeholder="Örn: Ahmet Yılmaz" required></div><div class="form-group"><label for="email">E-posta Adresi <span class="req">*</span></label><input type="email" id="email" name="email" placeholder="ornek@alanadi.com" required></div><div class="form-group"><label for="telefon">Telefon Numarası <span class="req">*</span></label><input type="tel" id="telefon" name="telefon" placeholder="05XX XXX XX XX" required></div><div class="form-group"><label for="sirket">Kurum / Şirket (Opsiyonel)</label><input type="text" id="sirket" name="sirket" placeholder="Çalıştığınız kurum"></div></div></div><div class="form-section"><h2><span class="step-num">02</span> Randevu Detayları</h2><div class="form-grid"><div class="form-group"><label for="hizmet_turu">Hizmet / Görüşme Türü <span class="req">*</span></label><select id="hizmet_turu" name="hizmet_turu" required><option value="" disabled selected>Lütfen bir seçenek belirleyin</option><option value="danismanlik">Teknik Danışmanlık</option><option value="proje_gorusmesi">Proje Planlama Görüşmesi</option><option value="egitim">Birebir Eğitim / Mentorluk</option><option value="diger">Diğer</option></select></div><div class="form-group"><label for="gorusme_yontemi">Görüşme Yöntemi <span class="req">*</span></label><div class="radio-group"><label class="radio-card"><input type="radio" name="gorusme_yontemi" value="Online (Zoom/Meet)" required checked><span>Online (Zoom / Meet)</span></label><label class="radio-card"><input type="radio" name="gorusme_yontemi" value="Yüz Yüze" required><span>Yüz Yüze</span></label></div></div><div class="form-group"><label for="randevu_tarihi">Tercih Edilen Tarih <span class="req">*</span></label><input type="date" id="randevu_tarihi" name="randevu_tarihi" required></div><div class="form-group"><label for="randevu_saati">Tercih Edilen Saat <span class="req">*</span></label><select id="randevu_saati" name="randevu_saati" required><option value="" disabled selected>Saat seçiniz</option><option value="09:30">09:30</option><option value="11:00">11:00</option><option value="13:30">13:30</option><option value="15:00">15:00</option><option value="16:30">16:30</option></select></div></div></div><div class="form-section"><h2><span class="step-num">03</span> Ek Notlar & Onay</h2><div class="form-group"><label for="notlar">Görüşme Konusu ve Ek Notlarınız</label><textarea id="notlar" name="notlar" rows="4" maxlength="500" placeholder="Görüşmede ele almak istediğiniz konuları kısaca özetleyebilirsiniz..."></textarea><div class="char-counter"><span id="charCount">0</span> / 500 karakter</div></div><div class="form-group checkbox-group"><label class="checkbox-label"><input type="checkbox" id="kvkk_onay" name="kvkk_onay" value="Onaylandı" required><span>Kişisel verilerimin randevu oluşturma amacıyla işlenmesini kabul ediyorum. <span class="req">*</span></span></label></div></div><div class="form-actions"><button type="submit" class="submit-btn"><span>Randevu Talebi Gönder</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></button></div></form></section></main><footer class="form-footer"><p>&copy; 2025 Kadir Arslan. Tüm hakları saklıdır.</p></footer></div>
-  <script src="script.js?v=2"></script>
-  <script src="submit.js?v=2"></script>
-</body>
-</html>
+<footer class="orar-tr-footer" data-orar-tr-footer="true"><img src="../orar-tr-logo.png" alt="Orar TR Logo" /><span>Geliştiren <strong>Orar TR</strong></span><span>·</span><a href="https://orar.tr" target="_blank" rel="noopener noreferrer">https://orar.tr</a></footer>
+              <script src="script.js?v=3"></script>
+              <script src="submit.js?v=3"></script>
+            </body>
+            </html>
