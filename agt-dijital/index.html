@@ -1,0 +1,79 @@
+            <!DOCTYPE html>
+            <html lang="tr">
+            <head>
+              <meta charset="UTF-8" />
+              <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+              <title>Agt Dijital · Orar TR</title>
+              <link rel="icon" type="image/png" href="../orar-tr-logo.png" />
+              <link rel="stylesheet" href="styles.css?v=1" />
+              <style>.orar-tr-brand-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 16px;
+  margin: 0 auto 14px;
+  max-width: 720px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.orar-tr-brand-bar img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #090A10;
+  padding: 2px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+}
+.orar-tr-brand-bar span {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: inherit;
+  opacity: 0.92;
+}
+.orar-tr-footer {
+  margin: 28px auto 18px;
+  padding: 14px 18px;
+  max-width: 720px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 14px;
+  background: #090A10;
+  color: #f1f5f9;
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  text-align: center;
+}
+.orar-tr-footer img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.orar-tr-footer strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+.orar-tr-footer a {
+  color: #f87171;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(248, 113, 113, 0.45);
+}
+.orar-tr-footer a:hover {
+  color: #fca5a5;
+}</style>
+            </head>
+            <body>
+            <div class="orar-tr-brand-bar" data-orar-tr-header="true"><img src="../orar-tr-logo.png" alt="Orar TR Logo" /><span>Orar TR Formlar</span></div>
+<header class="form-header"><h1>Agt Dijital</h1><p>Kariyer Fırsatları - İş Başvuru Formu</p></header><main><div class="form-container"><form id="is-basvuru-formu" action="#" method="POST"><div class="form-group"><label for="ad_soyad">Adınız Soyadınız <span class="required">*</span></label><input type="text" id="ad_soyad" name="ad_soyad" placeholder="Örn: Ahmet Yılmaz" required></div><div class="form-row"><div class="form-group"><label for="email">E-Posta Adresiniz <span class="required">*</span></label><input type="email" id="email" name="email" placeholder="ornek@domain.com" required></div><div class="form-group"><label for="telefon">Telefon Numaranız <span class="required">*</span></label><input type="tel" id="telefon" name="telefon" placeholder="05XX XXX XX XX" required></div></div><div class="form-row"><div class="form-group"><label for="pozisyon">Başvurmak İstediğiniz Pozisyon <span class="required">*</span></label><select id="pozisyon" name="pozisyon" required><option value="">Lütfen bir pozisyon seçin</option><option value="frontend">Frontend Developer</option><option value="backend">Backend Developer</option><option value="ui_ux">UI/UX Tasarımcı</option><option value="dijital_pazarlama">Dijital Pazarlama Uzmanı</option></select></div><div class="form-group"><label for="deneyim">Deneyim Süreniz <span class="required">*</span></label><select id="deneyim" name="deneyim" required><option value="">Seçiniz</option><option value="0-1">0 - 1 Yıl (Junior)</option><option value="1-3">1 - 3 Yıl (Mid-Level)</option><option value="3-5">3 - 5 Yıl (Senior)</option><option value="5+">5 Yıl ve Üzeri (Lead/Expert)</option></select></div></div><div class="form-group"><label for="linkedin">LinkedIn veya Portfolyo Linkiniz</label><input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/kullaniciadi"></div><div class="form-group"><label for="mesaj">Kendinizden Bahsedin ve Neden Agt Dijital? <span class="required">*</span></label><textarea id="mesaj" name="mesaj" rows="5" placeholder="Kariyer hedefleriniz ve yetkinliklerinizden kısaca bahsedin..." required></textarea><span class="char-counter">En az 50 karakter yazmalısınız.</span></div><div class="form-group checkbox-group"><input type="checkbox" id="kvkk" name="kvkk" required><label for="kvkk">Agt Dijital iş başvurusu süreçleri kapsamında kişisel verilerimin işlenmesini kabul ediyorum. <span class="required">*</span></label></div><div class="form-actions"><button type="submit" class="submit-btn">Başvuruyu Gönder</button></div></form></div></main>
+<footer class="orar-tr-footer" data-orar-tr-footer="true"><img src="../orar-tr-logo.png" alt="Orar TR Logo" /><span>Geliştiren <strong>Orar TR</strong></span><span>·</span><a href="https://orar.tr" target="_blank" rel="noopener noreferrer">https://orar.tr</a></footer>
+              <script src="script.js?v=1"></script>
+              <script src="submit.js?v=1"></script>
+            </body>
+            </html>
